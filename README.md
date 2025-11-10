@@ -8,8 +8,8 @@
 ## Installation
 1. Clone this repository:
    ```sh
-   git clone <repo-url>
-   cd VMS-Desktop
+   git clone https://github.com/mdyalam/VMS-Desktop-app
+   cd VMS-Desktop-app
    ```
 2. Install required Python packages:
    ```sh
